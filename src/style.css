@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+@layer components {
+  .btn { @apply cursor-pointer rounded border border-slate-700 bg-slate-800 px-3 py-1 text-sm hover:bg-slate-700; }
+  .field { @apply w-full rounded border border-slate-700 bg-slate-900 p-2 font-mono text-sm; }
+  .title { @apply mb-2 text-sm font-semibold uppercase tracking-wide text-slate-400; }
+  .badge { @apply rounded-full border px-3 py-1 text-xs font-semibold; }
+  .badge[data-tone='good'] { @apply border-emerald-600 bg-emerald-950 text-emerald-300; }
+  .badge[data-tone='bad'] { @apply border-rose-600 bg-rose-950 text-rose-300; }
+  .badge[data-tone='idle'] { @apply border-slate-600 bg-slate-900 text-slate-400; }
+
+  /* A transparent textarea over a coloured <pre>. Both must wrap identically. */
+  .editor { @apply relative h-64 rounded border border-slate-700 bg-slate-900; }
+  .editor > * {
+    @apply absolute inset-0 m-0 h-full w-full overflow-y-scroll p-3 font-mono text-sm break-all whitespace-pre-wrap;
+  }
+  .editor textarea { @apply resize-none bg-transparent text-transparent caret-white; }
+}
