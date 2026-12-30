@@ -3,6 +3,17 @@
 Decode, verify and sign JSON Web Tokens in the browser, using the Web Crypto API.
 No token or key leaves your machine.
 
+## Screenshots
+
+### Verified token
+![Verified token](screenshots/verified.png)
+
+### Invalid signature
+![Invalid signature](screenshots/invalid.png)
+
+### Claims table
+![Claims table](screenshots/claims.png)
+
 ## Features
 
 - Colour-coded header, payload and signature
