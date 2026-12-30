@@ -6,13 +6,13 @@ No token or key leaves your machine.
 ## Screenshots
 
 ### Verified token
-![Verified token](screenshots/verified.png)
+![Verified token](C:\Users\DELL\OneDrive\Pictures\Screenshots\verified.png)
 
 ### Invalid signature
-![Invalid signature](screenshots/invalid.png)
+![Invalid signature](C:\Users\DELL\OneDrive\Pictures\Screenshots\invalid.png)
 
 ### Claims table
-![Claims table](screenshots/claims.png)
+![Claims table](C:\Users\DELL\OneDrive\Pictures\Screenshots\claims.png)
 
 ## Features
 
