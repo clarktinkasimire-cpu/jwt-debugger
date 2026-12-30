@@ -3,16 +3,6 @@
 Decode, verify and sign JSON Web Tokens in the browser, using the Web Crypto API.
 No token or key leaves your machine.
 
-## Screenshots
-
-### Verified token
-![Verified token](C:\Users\DELL\OneDrive\Pictures\Screenshots\verified.png)
-
-### Invalid signature
-![Invalid signature](C:\Users\DELL\OneDrive\Pictures\Screenshots\invalid.png)
-
-### Claims table
-![Claims table](C:\Users\DELL\OneDrive\Pictures\Screenshots\claims.png)
 
 ## Features
 
